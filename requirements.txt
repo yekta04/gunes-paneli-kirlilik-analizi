@@ -1,0 +1,10 @@
+opencv-python-headless
+numpy
+matplotlib
+pandas
+jupyter
+ipykernel
+nbconvert
+streamlit
+scikit-learn
+joblib
