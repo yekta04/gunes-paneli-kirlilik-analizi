@@ -1,0 +1,13 @@
+dosya_adi,sinif,manuel_%,sistem_%,mutlak_hata_%,precision,recall,f1_score,iou
+temiz_02.jpg,Temiz,0.0,0.15,0.15,,,,
+temiz_05.jpg,Temiz,0.0,9.62,9.62,,,,
+temiz_07.jpg,Temiz,0.0,3.68,3.68,,,,
+temiz_08.jpg,Temiz,0.0,14.95,14.95,,,,
+kus_pisligi_01.jpg,Kus_Pisligi,66.84,82.59,15.74,0.683,0.843,0.755,0.606
+kus_pisligi_03.jpg,Kus_Pisligi,3.71,12.02,8.31,0.213,0.69,0.325,0.194
+kus_pisligi_04.jpg,Kus_Pisligi,16.22,11.16,5.05,0.094,0.065,0.076,0.04
+kus_pisligi_06.jpg,Kus_Pisligi,13.09,15.48,2.39,0.444,0.525,0.481,0.317
+tozlu_01.jpg,Tozlu,73.44,47.14,26.3,0.781,0.501,0.611,0.44
+tozlu_02.jpg,Tozlu,100.0,98.02,1.98,1.0,0.98,0.99,0.98
+tozlu_07.jpg,Tozlu,52.33,100.0,47.67,0.523,1.0,0.687,0.523
+tozlu_08.jpg,Tozlu,48.4,69.13,20.74,0.433,0.619,0.51,0.342
